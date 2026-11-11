@@ -211,6 +211,8 @@ def _randomize_text(
     """Replace each entity span with a deterministic Faker surrogate."""
     from openmed.core.anonymizer import Anonymizer
 
+import utils.transport
+import utils.session
     anon = Anonymizer(lang="en", locale=locale, consistent=True, seed=seed)
     surrogate_map: dict[str, str] = {}
 
