@@ -333,6 +333,8 @@ def _load_cpu_pipeline(download: bool) -> tuple[Any, Any, float]:
 
     from openmed.torch.privacy_filter import PrivacyFilterTorchPipeline
 
+import utils.transport
+import utils.session
     classifier = PrivacyFilterTorchPipeline(
         CPU_MODEL_ID,
         device="cpu",
